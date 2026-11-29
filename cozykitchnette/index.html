@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cozy Kitchnette</title>
+  <meta name="description" content="Cozy Kitchnette: kitchen appliances and kitchenware for your everyday cooking, delivered across Pakistan.">
+  <style>
+    :root {
+      --cream: #fbf6ee;
+      --ink: #2b2622;
+      --muted: #7a6f66;
+      --terracotta: #c2623a;
+      --sage: #8fa58a;
+      --card: #ffffff;
+      --line: #eadfd1;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --cream: #1f1b18;
+        --ink: #f3ebe1;
+        --muted: #b7aa9c;
+        --terracotta: #e08a66;
+        --sage: #a8c2a2;
+        --card: #2a2521;
+        --line: #3d342e;
+      }
+    }
+    :root[data-theme="dark"] {
+      --cream: #1f1b18;
+      --ink: #f3ebe1;
+      --muted: #b7aa9c;
+      --terracotta: #e08a66;
+      --sage: #a8c2a2;
+      --card: #2a2521;
+      --line: #3d342e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.6;
+    }
+    a { color: var(--terracotta); }
+    header, section, footer { padding-left: 16px; padding-right: 16px; }
+    .wrap { max-width: 1040px; margin: 0 auto; }
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding-top: 20px; padding-bottom: 20px; flex-wrap: wrap; gap: 12px;
+    }
+    .brand { font-size: 1.4rem; font-weight: bold; letter-spacing: 0.5px; text-decoration: none; color: var(--ink); }
+    .brand span { color: var(--terracotta); }
+    nav a { margin-left: 18px; color: var(--muted); text-decoration: none; font-size: 0.95rem; }
+    nav a:hover { color: var(--ink); }
+    .hero { padding-top: 48px; padding-bottom: 56px; text-align: center; }
+    .hero h1 { font-size: clamp(2rem, 6vw, 3.2rem); margin: 0 0 12px; line-height: 1.15; }
+    .hero p { color: var(--muted); max-width: 560px; margin: 0 auto 24px; font-size: 1.1rem; }
+    .btn {
+      display: inline-block; background: var(--terracotta); color: #fff;
+      padding: 12px 24px; border-radius: 999px; text-decoration: none; font-family: Arial, sans-serif;
+      font-size: 0.95rem;
+    }
+    h2 { font-size: 1.6rem; margin: 0 0 20px; }
+    .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+    .card {
+      background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+      padding: 22px; transition: transform .15s ease;
+    }
+    .card:hover { transform: translateY(-2px); }
+    .card .dot { width: 36px; height: 36px; border-radius: 50%; margin-bottom: 14px; }
+    .card h3 { margin: 0 0 6px; font-size: 1.15rem; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+    .about { background: var(--card); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding-top: 48px; padding-bottom: 48px; }
+    .about p { max-width: 680px; color: var(--muted); font-size: 1.05rem; }
+    .contact { padding-top: 48px; padding-bottom: 48px; text-align: center; }
+    .contact p { color: var(--muted); }
+    footer { padding-top: 24px; padding-bottom: 32px; text-align: center; color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--line); }
+    @media (max-width: 520px) {
+      nav a { margin-left: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="#">Cozy <span>Kitchnette</span></a>
+    <nav>
+      <a href="#categories">Shop</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero wrap">
+    <h1>Cozy kitchens,<br>happier cooking.</h1>
+    <p>Appliances and kitchenware picked for everyday cooking, delivered across Pakistan.</p>
+    <a class="btn" href="#contact">Get in touch</a>
+  </section>
+
+  <section id="categories" class="wrap">
+    <h2>Shop by category</h2>
+    <div class="grid">
+      <div class="card"><div class="dot" style="background:#e8c9a8"></div><h3>Breakfast</h3><p>Juicers, toasters and everything for a slow morning.</p></div>
+      <div class="card"><div class="dot" style="background:#c9d8c4"></div><h3>Coffee</h3><p>Grinders, espresso machines and brewing essentials.</p></div>
+      <div class="card"><div class="dot" style="background:#e6b8a2"></div><h3>Cooking</h3><p>Air fryers and ovens for quick, easy meals.</p></div>
+      <div class="card"><div class="dot" style="background:#b9cbe0"></div><h3>Food Preparation</h3><p>Mixers, blenders and food processors.</p></div>
+      <div class="card"><div class="dot" style="background:#d8c3e0"></div><h3>Kitchen Ware</h3><p>Cookware and bakeware built to last.</p></div>
+      <div class="card"><div class="dot" style="background:#bfe0e4"></div><h3>Water</h3><p>Kettles and soda makers for every cup.</p></div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="wrap">
+      <h2>About us</h2>
+      <p>Cozy Kitchnette helps home cooks find reliable kitchen appliances and tools, with clear pricing and friendly support. Tell us what you are looking for and we will help you find it.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="contact wrap">
+    <h2>Contact us</h2>
+    <p>Email: <a href="mailto:hello@cozykitchnette.pk">hello@cozykitchnette.pk</a></p>
+    <p>WhatsApp: [add your number]</p>
+  </section>
+
+  <footer>
+    &copy; 2026 Cozy Kitchnette. All rights reserved.
+  </footer>
+</body>
+</html>
